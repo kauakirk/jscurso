@@ -1,5 +1,11 @@
-const App = ()=>{
-  return(<p className="bg-blue-500"> kaua</p>)
-}
+import Input from "./components/Input";
+const App = () => {
+  return (
+    <p className="flex gap-2 bg-blue-500 p-6">
+      <Input placeholder="E-mail" type="email" />
+      <Input placeholder="Senha" type="password" />
+    </p>
+  );
+};
 
 export default App;
